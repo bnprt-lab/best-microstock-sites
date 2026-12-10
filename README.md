@@ -1,5 +1,8 @@
 # Best Microstock Sites for Contributors 2027 — Royalties, Payouts, Upload Routes
 
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bnprt-lab/best-microstock-sites/blob/main/best_microstock_sites_2027_royalty_calculator.ipynb) **Best microstock sites 2027 royalty calculator** — runnable notebook, no setup.
+
 **Best microstock sites for contributors compared on one table: royalty rates, minimum payouts and how files reach each agency, checked on the official pages on 2026-12-04.** Source article: [best microstock sites for contributors in 2027](https://cyberstock.lol/blog/the-best-microstock-agencies-for-contributors-in-2026-and-how-to-upload-to-all-of-them?utm_source=github&utm_medium=repo&utm_campaign=page-best-microstock-sites).
 
 > **At a glance:** 10 agencies · royalties from 15% to 60% · minimum payouts $25–$100 · Shutterstock's new Standard rate (15%) starts 2027-01-01 · [CSV](microstock_royalties_2027.csv) · [1-page PDF cheat sheet](best-microstock-sites-2027-cheat-sheet.pdf)
